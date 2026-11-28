@@ -306,6 +306,8 @@ table.status tr:nth-child(even) { background: #f7f6fb; }
   font-size: 0.75rem;
   font-weight: 600;
 }
+.status-planned { background: #eeeeee; color: #555; }
+.status-ready { background: #e3f5e1; color: #2d6a27; }
 .status-scheduled { background: #eee6ff; color: var(--accent); }
 .status-observed { background: #fff3d6; color: #8a6800; }
 .status-reduced { background: #d9f2ff; color: #005c7b; }
