@@ -174,7 +174,8 @@ main > section.hero-band { padding-top: 3.5rem; }
   border: 1px solid var(--gold);
   box-shadow: 0 4px 16px rgba(254,184,37,0.18);
 }
-.person-lead .avatar { width: 84px; height: 84px; font-size: 1.4rem; }
+.person-lead .avatar { width: 104px; height: 104px; font-size: 1.5rem; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .person-lead h3 { font-size: 1.2rem; }
 
 @media (max-width: 700px) {
@@ -195,7 +196,8 @@ main > section.hero-band { padding-top: 3.5rem; }
   box-shadow: 0 8px 20px rgba(35,68,121,0.14);
 }
 .avatar {
-  width: 64px; height: 64px;
+  width: 80px; height: 80px;
+  overflow: hidden;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--accent-light), var(--accent));
   color: #fff;

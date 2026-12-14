@@ -7,7 +7,7 @@ PI Rafael Luque. Structure and conventions modeled on [KRONOS](https://kronos-jw
 Plain HTML/CSS, no build step — `index.html` + `style.css`. Live at [in-at-sync.github.io](https://in-at-sync.github.io/).
 
 ## To do
-- [ ] Headshots for team photos (currently initials placeholders; collected via onboarding form, on hold until Rafael decides)
+- [x] Headshots: added Dec 14, 2026 for the 26 members who consented ("Yes, all three") and uploaded a photo (`assets/team/`, 256 px square crops). Initials remain for consenting members without an upload (Welbanks, Ribas, Bonfanti, Porqueras-León, Venturini, Leleu) and for name-and-affiliation-only members.
 - [ ] Team list: add new members once approved (e.g. Andrea Damonte, pending §2 approval)
 - [ ] Hero status badge: Implementation → Observing after Dec 3, 2026
 - [ ] Code of Conduct: AAS Code of Ethics (agreement §7), after the all-hands on Dec 2, 2026
