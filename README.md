@@ -8,7 +8,7 @@ Plain HTML/CSS, no build step — `index.html` + `style.css`. Live at [in-at-syn
 
 ## To do
 - [x] Headshots: added Dec 14, 2026 for the 26 members who consented ("Yes, all three") and uploaded a photo (`assets/team/`, 256 px square crops). Initials remain for consenting members without an upload (Welbanks, Ribas, Bonfanti, Porqueras-León, Venturini, Leleu) and for name-and-affiliation-only members.
-- [ ] Team list: add new members once approved (e.g. Andrea Damonte, pending §2 approval)
+- [ ] Team list: add new members once approved (Damonte and Petz added Dec 14, 2026)
 - [ ] Hero status badge: Implementation → Observing after Dec 3, 2026
 - [ ] Code of Conduct: AAS Code of Ethics (agreement §7), after the all-hands on Dec 2, 2026
 - [ ] Per-paper repo links once created under [in-at-sync](https://github.com/in-at-sync)
